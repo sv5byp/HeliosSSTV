@@ -1,0 +1,9 @@
+{
+  "version": "2.1.08",
+  "url": "https://github.com/sv5byp/HeliosSSTV/releases/download/v2.1.08/HeliosSSTV-Setup-2.1.08.exe",
+  "notes": "Helios SSTV 2.1.08 Beta: upgrades the original installed Helios, keeps its settings, log and image folders; KG-STV Digital, common services, GitHub Beta updates.",
+  "sha256": "3c51e04db87ad77f39f6f14747fee85a15bb886f2b445dfd046624319c589cf1",
+  "size": 15930680,
+  "channel": "beta"
+}
+
