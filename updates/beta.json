@@ -1,9 +1,13 @@
 {
-  "version": "2.1.08",
-  "url": "https://github.com/sv5byp/HeliosSSTV/releases/download/v2.1.08/HeliosSSTV-Setup-2.1.08.exe",
-  "notes": "Helios SSTV 2.1.08 Beta: upgrades the original installed Helios, keeps its settings, log and image folders; KG-STV Digital, common services, GitHub Beta updates.",
-  "sha256": "3c51e04db87ad77f39f6f14747fee85a15bb886f2b445dfd046624319c589cf1",
-  "size": 15930680,
-  "channel": "beta"
+  "version": "3.0.1",
+  "url": "https://github.com/sv5byp/HeliosSSTV/releases/download/v3.0.1/HeliosSSTV-Setup-3.0.1.exe",
+  "sha256": "44dadd8ce9a90af74223c69b09f238dfd6bec18a368b85d1bd62e7739f7f69e6",
+  "size": 15652229,
+  "notes": "Helios SSTV 3.0.1: improved analog RX, offline AI Enhance, experimental KG-STV Digital, template and layout improvements. Back up your personal data and close Helios before updating. For separate legacy Helios SSTV Beta (e.g. 2.1.06), use the matching LegacyBeta installer manually for the first upgrade.",
+  "channel": "beta",
+  "legacy_beta": {
+    "url": "https://github.com/sv5byp/HeliosSSTV/releases/download/v3.0.1/HeliosSSTV-Setup-3.0.1-LegacyBeta.exe",
+    "sha256": "e30da54ac1eb9b6159f12d34a4ae4caba6b2a98ff90534ae95c98f24f1be5fed",
+    "size": 15650270
+  }
 }
-
