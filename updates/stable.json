@@ -1,13 +1,13 @@
 {
-  "version": "3.0.9",
-  "url": "https://github.com/sv5byp/HeliosSSTV/releases/download/v3.0.9/HeliosSSTV-Setup-3.0.9.exe",
-  "sha256": "b12fd0671b72cd8176500a8126242255336371733550443fd864c86c4a8ffee9",
-  "size": 16007793,
-  "notes": "Helios SSTV 3.0.9: Robot 8 B/W automatic reception; improved spectrum, Picture Editor RX frames, HRD/Logger32 UDP logging, QRZ/eQSL/Club Log/LoTW, CAT radio mode and last-frequency restore, and compact Settings. Back up personal data and close Helios before updating. For separate legacy Helios SSTV Beta use the matching LegacyBeta installer.",
-  "channel": "stable",
+  "version": "3.0.10",
+  "url": "https://github.com/sv5byp/HeliosSSTV/releases/download/v3.0.10/HeliosSSTV-Setup-3.0.10.exe",
+  "sha256": "d105e5c5eeec9138a456d5302ff1245006ab439f3998f68e38d8df703f6129d2",
+  "size": 16008212,
+  "notes": "Helios SSTV 3.0.10: improved KG-STV reception across signal interruptions, independent analog/digital transmit levels, live digital transmit level adjustment, Record moved to File, and Fire 2 text style. Back up personal data and close Helios before updating. For separate legacy Helios SSTV Beta use the matching LegacyBeta installer.",
   "legacy_beta": {
-    "url": "https://github.com/sv5byp/HeliosSSTV/releases/download/v3.0.9/HeliosSSTV-Setup-3.0.9-LegacyBeta.exe",
-    "sha256": "b37390c1ddc3c9e81794d762bdc1fd1f1fb6f3f9edbe93106cdf51a7569dcd0f",
-    "size": 16007469
-  }
+    "url": "https://github.com/sv5byp/HeliosSSTV/releases/download/v3.0.10/HeliosSSTV-Setup-3.0.10-LegacyBeta.exe",
+    "sha256": "66557b8ef3d4193549914e8af6cc493fae88554f46a9619acb91770d83aeee58",
+    "size": 16010605
+  },
+  "channel": "stable"
 }
