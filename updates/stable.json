@@ -1,13 +1,13 @@
 {
-  "version": "3.0.10",
-  "url": "https://github.com/sv5byp/HeliosSSTV/releases/download/v3.0.10/HeliosSSTV-Setup-3.0.10.exe",
-  "sha256": "d105e5c5eeec9138a456d5302ff1245006ab439f3998f68e38d8df703f6129d2",
-  "size": 16008212,
-  "notes": "Helios SSTV 3.0.10: improved KG-STV reception across signal interruptions, independent analog/digital transmit levels, live digital transmit level adjustment, Record moved to File, and Fire 2 text style. Back up personal data and close Helios before updating. For separate legacy Helios SSTV Beta use the matching LegacyBeta installer.",
+  "version": "3.0.11",
+  "url": "https://github.com/sv5byp/HeliosSSTV/releases/download/v3.0.11/HeliosSSTV-Setup-3.0.11.exe",
+  "sha256": "06ed4028bde30893099fb2fbaacdf86c036ef5b907dfdb864f86f277762c69f4",
+  "size": 15902116,
+  "notes": "Helios SSTV 3.0.11: improved KG-STV MSK reception (HF validation pending), optional radio and antenna descriptions in PSK Reporter, and compact Settings. Back up personal data and close Helios before updating. For separate legacy Helios SSTV Beta use the matching LegacyBeta installer.",
   "legacy_beta": {
-    "url": "https://github.com/sv5byp/HeliosSSTV/releases/download/v3.0.10/HeliosSSTV-Setup-3.0.10-LegacyBeta.exe",
-    "sha256": "66557b8ef3d4193549914e8af6cc493fae88554f46a9619acb91770d83aeee58",
-    "size": 16010605
+    "url": "https://github.com/sv5byp/HeliosSSTV/releases/download/v3.0.11/HeliosSSTV-Setup-3.0.11-LegacyBeta.exe",
+    "sha256": "ced128235a4b197928ba4a6e80bdec6d03570b2a288f773f42919edbdc8beb28",
+    "size": 15900279
   },
   "channel": "stable"
 }
