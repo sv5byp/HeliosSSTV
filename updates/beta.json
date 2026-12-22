@@ -1,13 +1,13 @@
 {
-  "version": "3.0.11",
-  "url": "https://github.com/sv5byp/HeliosSSTV/releases/download/v3.0.11/HeliosSSTV-Setup-3.0.11.exe",
-  "sha256": "06ed4028bde30893099fb2fbaacdf86c036ef5b907dfdb864f86f277762c69f4",
-  "size": 15902116,
-  "notes": "Helios SSTV 3.0.11: improved KG-STV MSK reception (HF validation pending), optional radio and antenna descriptions in PSK Reporter, and compact Settings. Back up personal data and close Helios before updating. For separate legacy Helios SSTV Beta use the matching LegacyBeta installer.",
+  "version": "3.0.14",
+  "url": "https://github.com/sv5byp/HeliosSSTV/releases/download/v3.0.14/HeliosSSTV-Setup-3.0.14.exe",
+  "sha256": "7a08f2b831787e780d9c23a2a7d5a90cc71c3c62dca52aa706986121a584b71b",
+  "size": 16033907,
+  "notes": "Helios SSTV 3.0.14: Helios Hybrid B/W QSB, Repeater picture Header, DXCC flags in Receive and Log book, COUNTRY/DXCC in ADIF and English Help. Hybrid 1/2 unchanged. Close Helios and back up your personal data before updating.",
   "legacy_beta": {
-    "url": "https://github.com/sv5byp/HeliosSSTV/releases/download/v3.0.11/HeliosSSTV-Setup-3.0.11-LegacyBeta.exe",
-    "sha256": "ced128235a4b197928ba4a6e80bdec6d03570b2a288f773f42919edbdc8beb28",
-    "size": 15900279
+    "url": "https://github.com/sv5byp/HeliosSSTV/releases/download/v3.0.14/HeliosSSTV-Setup-3.0.14-LegacyBeta.exe",
+    "sha256": "f29ac474f4f61e2268d6be9fdc7555763b6598104f3d83e176b461aa127109a4",
+    "size": 16032027
   },
   "channel": "beta"
 }
