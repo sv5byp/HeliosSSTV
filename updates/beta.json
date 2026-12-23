@@ -1,13 +1,13 @@
 {
-  "version": "3.0.14",
-  "url": "https://github.com/sv5byp/HeliosSSTV/releases/download/v3.0.14/HeliosSSTV-Setup-3.0.14.exe",
-  "sha256": "7a08f2b831787e780d9c23a2a7d5a90cc71c3c62dca52aa706986121a584b71b",
-  "size": 16033907,
-  "notes": "Helios SSTV 3.0.14: Helios Hybrid B/W QSB, Repeater picture Header, DXCC flags in Receive and Log book, COUNTRY/DXCC in ADIF and English Help. Hybrid 1/2 unchanged. Close Helios and back up your personal data before updating.",
+  "version": "3.0.15",
+  "url": "https://github.com/sv5byp/HeliosSSTV/releases/download/v3.0.15/HeliosSSTV-Setup-3.0.15.exe",
+  "sha256": "2b6186eecc6d14f44b2caee849a91367b48bca9f5da7f99183ec9fb8aed2f622",
+  "size": 16055154,
+  "notes": "Helios SSTV 3.0.15: automatic Name/QTH completion from ADIF for typed and FSK-ID callsigns; centered Receive controls; clearer spectrum/waterfall; improved weak VIS acquisition; grouped Hybrid modes; English Help and acknowledgements. Close Helios and back up your personal data before updating.",
   "legacy_beta": {
-    "url": "https://github.com/sv5byp/HeliosSSTV/releases/download/v3.0.14/HeliosSSTV-Setup-3.0.14-LegacyBeta.exe",
-    "sha256": "f29ac474f4f61e2268d6be9fdc7555763b6598104f3d83e176b461aa127109a4",
-    "size": 16032027
+    "url": "https://github.com/sv5byp/HeliosSSTV/releases/download/v3.0.15/HeliosSSTV-Setup-3.0.15-LegacyBeta.exe",
+    "sha256": "3417682b3dfcc5181aae2caa3400574afdcd56cc307c053ebbcac22966271c01",
+    "size": 16051328
   },
   "channel": "beta"
 }
