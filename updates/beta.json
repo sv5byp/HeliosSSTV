@@ -1,13 +1,13 @@
 {
-  "version": "3.0.15",
-  "url": "https://github.com/sv5byp/HeliosSSTV/releases/download/v3.0.15/HeliosSSTV-Setup-3.0.15.exe",
-  "sha256": "2b6186eecc6d14f44b2caee849a91367b48bca9f5da7f99183ec9fb8aed2f622",
-  "size": 16055154,
-  "notes": "Helios SSTV 3.0.15: automatic Name/QTH completion from ADIF for typed and FSK-ID callsigns; centered Receive controls; clearer spectrum/waterfall; improved weak VIS acquisition; grouped Hybrid modes; English Help and acknowledgements. Close Helios and back up your personal data before updating.",
+  "version": "3.0.17",
+  "url": "https://github.com/sv5byp/HeliosSSTV/releases/download/v3.0.17/HeliosSSTV-Setup-3.0.17.exe",
+  "sha256": "6acf73033fe8b65f0ff7c64697d366d6e32a872c841e3ef12825f78cbd8252fe",
+  "size": 16058129,
+  "notes": "Helios SSTV 3.0.17: independent spectrum and waterfall colour settings; improved FSK-ID boundary recovery; Later defers updates for this session and update prompts wait for idle. English Help updated. Close Helios and back up your personal data before updating.",
   "legacy_beta": {
-    "url": "https://github.com/sv5byp/HeliosSSTV/releases/download/v3.0.15/HeliosSSTV-Setup-3.0.15-LegacyBeta.exe",
-    "sha256": "3417682b3dfcc5181aae2caa3400574afdcd56cc307c053ebbcac22966271c01",
-    "size": 16051328
+    "url": "https://github.com/sv5byp/HeliosSSTV/releases/download/v3.0.17/HeliosSSTV-Setup-3.0.17-LegacyBeta.exe",
+    "sha256": "b4514891e9a47977b8894f51ed70fefedd89096e923ea7168f03971969fae566",
+    "size": 16056353
   },
   "channel": "beta"
 }
