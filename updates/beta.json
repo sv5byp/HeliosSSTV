@@ -1,8 +1,8 @@
 {
-  "version": "3.0.20",
-  "url": "https://github.com/sv5byp/HeliosSSTV/releases/download/v3.0.20/HeliosSSTV-Setup-3.0.20.exe",
-  "sha256": "9a89871475bf225dc5e11742ddc56c960d50a6c85024a61d50d2a6b3a01f5208",
-  "size": 16093162,
-  "notes": "Helios SSTV 3.0.20: Hybrid reception recovery and preserved originals; HF Bands DATA-L/DATA-U selection; logbook and immediate History/editor improvements. English Help updated. Close Helios and back up your data before updating. This release provides the Standard installer only; separate old Beta installations have no new automatic Beta package.",
-  "channel": "beta"
+  "version": "3.0.21",
+  "channel": "beta",
+  "url": "https://github.com/sv5byp/HeliosSSTV/releases/download/v3.0.21/HeliosSSTV-Setup-3.0.21.exe",
+  "sha256": "2d842605f64b5f6e4a94149e9a7e3df379dba2c756e21ff2067a3d4d66a279e9",
+  "size": 16094580,
+  "notes": "Helios SSTV 3.0.21: progressive Hybrid B/W QSB preview with DSP; automatic colour Hybrid recovery/filling; one final History/editor image. English Help updated. Standard installer only; no new separate LegacyBeta package. Close Helios and back up personal data before updating."
 }
