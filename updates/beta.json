@@ -1,13 +1,8 @@
 {
-  "version": "3.0.17",
-  "url": "https://github.com/sv5byp/HeliosSSTV/releases/download/v3.0.17/HeliosSSTV-Setup-3.0.17.exe",
-  "sha256": "6acf73033fe8b65f0ff7c64697d366d6e32a872c841e3ef12825f78cbd8252fe",
-  "size": 16058129,
-  "notes": "Helios SSTV 3.0.17: independent spectrum and waterfall colour settings; improved FSK-ID boundary recovery; Later defers updates for this session and update prompts wait for idle. English Help updated. Close Helios and back up your personal data before updating.",
-  "legacy_beta": {
-    "url": "https://github.com/sv5byp/HeliosSSTV/releases/download/v3.0.17/HeliosSSTV-Setup-3.0.17-LegacyBeta.exe",
-    "sha256": "b4514891e9a47977b8894f51ed70fefedd89096e923ea7168f03971969fae566",
-    "size": 16056353
-  },
+  "version": "3.0.20",
+  "url": "https://github.com/sv5byp/HeliosSSTV/releases/download/v3.0.20/HeliosSSTV-Setup-3.0.20.exe",
+  "sha256": "9a89871475bf225dc5e11742ddc56c960d50a6c85024a61d50d2a6b3a01f5208",
+  "size": 16093162,
+  "notes": "Helios SSTV 3.0.20: Hybrid reception recovery and preserved originals; HF Bands DATA-L/DATA-U selection; logbook and immediate History/editor improvements. English Help updated. Close Helios and back up your data before updating. This release provides the Standard installer only; separate old Beta installations have no new automatic Beta package.",
   "channel": "beta"
 }
