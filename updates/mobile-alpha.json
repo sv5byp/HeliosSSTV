@@ -1,0 +1,11 @@
+{
+  "version": "0.20-alpha",
+  "version_code": 20,
+  "channel": "alpha",
+  "tag": "mobile-20",
+  "name": "Helios_SSTV_Mobile_0.20-alpha-arm64.apk",
+  "url": "https://github.com/sv5byp/HeliosSSTV/releases/download/mobile-20/Helios_SSTV_Mobile_0.20-alpha-arm64.apk",
+  "sha256": "fe170ba0764e5e9651352a420c6c8112e0afc6723a71c811158dacddbd546c76",
+  "size": 1585753,
+  "notes": "First public Android alpha. Independent mobile update channel, daily/manual checks and signed APK verification. Install manually once from 0.19; subsequent versions will use this channel."
+}
