@@ -1,11 +1,11 @@
 {
-  "version": "0.22-alpha",
-  "version_code": 22,
+  "version": "0.23-alpha",
+  "version_code": 23,
   "channel": "alpha",
-  "tag": "mobile-22",
-  "name": "Helios_SSTV_Mobile_0.22-alpha-arm64.apk",
-  "url": "https://github.com/sv5byp/HeliosSSTV/releases/download/mobile-22/Helios_SSTV_Mobile_0.22-alpha-arm64.apk",
-  "sha256": "cc721efc7a21479707673304ba017001a17cb681b98811f05ebdd35b1f4c27c6",
+  "tag": "mobile-23",
+  "name": "Helios_SSTV_Mobile_0.23-alpha-arm64.apk",
+  "url": "https://github.com/sv5byp/HeliosSSTV/releases/download/mobile-23/Helios_SSTV_Mobile_0.23-alpha-arm64.apk",
+  "sha256": "892d4100e8963d03be63362033c8cb75a7fdcbb3e1f9b929548745fa02d8de5e",
   "size": 1634905,
-  "notes": "40 PCM-verified public KiwiSDR receivers across six continents (35 new, 5 retained); one-time factory update preserving custom receivers; selected-frequency scan option, operator policy preflight and failed receiver cooldown. Real Android reception test pending."
+  "notes": "Immediate visual button press-in/release, gold highlight, brief quick-tap confirmation and muted disabled buttons. Native controls use stronger touch highlight. Existing radio actions, SDR pool and settings unchanged. Physical touch feedback test pending."
 }
