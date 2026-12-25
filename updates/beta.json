@@ -1,8 +1,8 @@
 {
-  "version": "3.0.22",
+  "version": "3.0.23",
   "channel": "beta",
-  "url": "https://github.com/sv5byp/HeliosSSTV/releases/download/v3.0.22/HeliosSSTV-Setup-3.0.22.exe",
-  "sha256": "7669d0634968bbf295d6a4f76845cd1c98384aa3eb222b5cc74dd97a51779faa",
-  "size": 19274346,
-  "notes": "Helios SSTV 3.0.22: per-frequency saved modes, Current mode, CAT models, TCI support and visible picture imports. Includes QSL Card, linked template and radio-operator caricature. Standard installer only; no new separate LegacyBeta package. Close Helios before updating."
+  "url": "https://github.com/sv5byp/HeliosSSTV/releases/download/v3.0.23/HeliosSSTV-Setup-3.0.23.exe",
+  "sha256": "3f965ea95a53cf26b2343156f0010eacf237dc70bbad99444010967487319e2a",
+  "size": 19301339,
+  "notes": "Helios SSTV 3.0.23: Radio model and Antenna in Station, PSK Reporter startup presence, live transmit-level control and responsive CAT polling. Existing settings retained. Standard installer only; no separate LegacyBeta package. Close Helios before updating."
 }
