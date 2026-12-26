@@ -1,8 +1,8 @@
 {
-  "version": "3.0.23",
+  "version": "3.0.24",
   "channel": "stable",
-  "url": "https://github.com/sv5byp/HeliosSSTV/releases/download/v3.0.23/HeliosSSTV-Setup-3.0.23.exe",
-  "sha256": "3f965ea95a53cf26b2343156f0010eacf237dc70bbad99444010967487319e2a",
-  "size": 19301339,
-  "notes": "Helios SSTV 3.0.23: Radio model and Antenna in Station, PSK Reporter startup presence, live transmit-level control and responsive CAT polling. Existing settings retained. Standard installer only; no separate LegacyBeta package. Close Helios before updating."
+  "url": "https://github.com/sv5byp/HeliosSSTV/releases/download/v3.0.24/HeliosSSTV-Setup-3.0.24.exe",
+  "sha256": "6e5555402b3e8c52608431d3cc31a5e243ffe7420de1149e51a6ce068a1b349c",
+  "size": 19316916,
+  "notes": "Helios SSTV 3.0.24: Robot 12 B/W sync acquisition, editor Band/Frequency fields, external F1 Help links and Silver Chrome text. Existing settings retained. Standard installer only; no separate LegacyBeta package. Close Helios before updating."
 }
