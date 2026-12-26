@@ -1,0 +1,28 @@
+name: Publish signed Helios Mobile 0.24 alpha
+on:
+  push:
+    branches: [mobile-release-0.24]
+    paths: ['.github/workflows/mobile-publish-0.24.yml']
+permissions:
+  contents: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Verify the signed mobile distribution
+        run: |
+          set -euo pipefail
+          cd mobile
+          sha256sum -c SHA256SUMS.txt
+          signer="$(find "${ANDROID_HOME:-${ANDROID_SDK_ROOT:-/usr/local/lib/android/sdk}}/build-tools" -type f -name apksigner | sort -V | tail -1)"
+          test -x "$signer"
+          "$signer" verify --verbose --print-certs Helios_SSTV_Mobile_0.24-alpha-arm64.apk | tee verify.txt
+          grep -q 'bd4099c61fadbd27b7bf1ef87e25dedfae913fccc60c6d8ca63d055625ea2b33' verify.txt
+      - name: Publish Android-only GitHub prerelease
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          gh release create mobile-24 mobile/Helios_SSTV_Mobile_0.24-alpha-arm64.apk mobile/SHA256SUMS.txt --repo "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" --prerelease --latest=false --title "Helios SSTV Mobile 0.24 Alpha (Android)" --notes-file mobile/RELEASE-NOTES-0.24.md
