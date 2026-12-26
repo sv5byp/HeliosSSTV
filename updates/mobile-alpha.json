@@ -1,11 +1,11 @@
 {
-  "version": "0.24-alpha",
-  "version_code": 24,
+  "version": "0.25-alpha",
+  "version_code": 25,
   "channel": "alpha",
-  "tag": "mobile-24",
-  "name": "Helios_SSTV_Mobile_0.24-alpha-arm64.apk",
-  "url": "https://github.com/sv5byp/HeliosSSTV/releases/download/mobile-24/Helios_SSTV_Mobile_0.24-alpha-arm64.apk",
-  "sha256": "f7302314e559d22c43e6b281d2b8d7513804127e2aa15ddb6c6baeff62d27bf3",
+  "tag": "mobile-25",
+  "name": "Helios_SSTV_Mobile_0.25-alpha-arm64.apk",
+  "url": "https://github.com/sv5byp/HeliosSSTV/releases/download/mobile-25/Helios_SSTV_Mobile_0.25-alpha-arm64.apk",
+  "sha256": "c12111cdf8e268be26beee8760e324ac538fe25735fc7ff773fdc0a8acd101ff",
   "size": 1651289,
-  "notes": "Large RX/TX History picture viewer, swipe up/down or Previous/Next, filtered-order browsing and image counter. Return to the same list, actions for selected image, confirmed deletion. Existing folders/settings unchanged. Physical swipe test pending."
+  "notes": "Larger bold gold SDR station name directly above frequency controls, wraps for long names and stays readable while locked. Bold turquoise current receiver/scan description. Existing radio functions, settings, and history unchanged. Phone appearance test pending."
 }
