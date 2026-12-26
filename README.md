@@ -4,12 +4,12 @@ Free Windows slow-scan television application by SV5BYP (Rhodes, Greece). Analog
 
 ## Android — Helios SSTV Mobile
 
-**0.23 Alpha** (Android 8+, ARM64) — public test release.
+**0.24 Alpha** (Android 8+, ARM64) — public test release.
 
-- [Android release notes](https://github.com/sv5byp/HeliosSSTV/releases/tag/mobile-23)
-- [Helios_SSTV_Mobile_0.23-alpha-arm64.apk](https://github.com/sv5byp/HeliosSSTV/releases/download/mobile-23/Helios_SSTV_Mobile_0.23-alpha-arm64.apk)
+- [Android release notes](https://github.com/sv5byp/HeliosSSTV/releases/tag/mobile-24)
+- [Helios_SSTV_Mobile_0.24-alpha-arm64.apk](https://github.com/sv5byp/HeliosSSTV/releases/download/mobile-24/Helios_SSTV_Mobile_0.24-alpha-arm64.apk)
 
-Mobile updates use an independent [alpha channel](https://github.com/sv5byp/HeliosSSTV/blob/main/updates/mobile-alpha.json). Existing 0.22 users can update in Settings → Software updates; the APK is also available for manual installation. Android asks for installation confirmation. The Windows update channels below are separate and unchanged. Mobile application source remains private.
+Mobile updates use an independent [alpha channel](https://github.com/sv5byp/HeliosSSTV/blob/main/updates/mobile-alpha.json). Existing 0.23 users can update in Settings → Software updates; the APK is also available for manual installation. Android asks for installation confirmation. The Windows update channels below are separate and unchanged. Mobile application source remains private.
 
 ## Current stable release — 3.0.11
 
