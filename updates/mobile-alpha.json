@@ -1,11 +1,11 @@
 {
-  "version": "0.25-alpha",
-  "version_code": 25,
+  "version": "0.30-alpha",
+  "version_code": 30,
   "channel": "alpha",
-  "tag": "mobile-25",
-  "name": "Helios_SSTV_Mobile_0.25-alpha-arm64.apk",
-  "url": "https://github.com/sv5byp/HeliosSSTV/releases/download/mobile-25/Helios_SSTV_Mobile_0.25-alpha-arm64.apk",
-  "sha256": "c12111cdf8e268be26beee8760e324ac538fe25735fc7ff773fdc0a8acd101ff",
-  "size": 1651289,
-  "notes": "Larger bold gold SDR station name directly above frequency controls, wraps for long names and stays readable while locked. Bold turquoise current receiver/scan description. Existing radio functions, settings, and history unchanged. Phone appearance test pending."
+  "tag": "mobile-30",
+  "name": "Helios_SSTV_Mobile_0.30-alpha-arm64.apk",
+  "url": "https://github.com/sv5byp/HeliosSSTV/releases/download/mobile-30/Helios_SSTV_Mobile_0.30-alpha-arm64.apk",
+  "sha256": "3a35616f9f740d49d65ca4d02a7ef77ed9df5dc080acb87461c26554c3f5a2cb",
+  "size": 1684057,
+  "notes": "Live RX History without interrupting SDR or microphone/USB reception; swipe, filter and refresh saved pictures. Select one or multiple images and confirm deletion; active RX pictures remain protected. Optional SDR callsign sharing (off by default), local diagnostics and reception recovery. Build and automated regression tests passed; real-phone testing of the latest changes is pending."
 }
