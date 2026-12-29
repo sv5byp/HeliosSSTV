@@ -1,8 +1,8 @@
 {
-  "version": "3.0.24",
+  "version": "3.0.25",
   "channel": "beta",
-  "url": "https://github.com/sv5byp/HeliosSSTV/releases/download/v3.0.24/HeliosSSTV-Setup-3.0.24.exe",
-  "sha256": "6e5555402b3e8c52608431d3cc31a5e243ffe7420de1149e51a6ce068a1b349c",
-  "size": 19316916,
-  "notes": "Helios SSTV 3.0.24: Robot 12 B/W sync acquisition, editor Band/Frequency fields, external F1 Help links and Silver Chrome text. Existing settings retained. Standard installer only; no separate LegacyBeta package. Close Helios before updating."
+  "url": "https://github.com/sv5byp/HeliosSSTV/releases/download/v3.0.25/HeliosSSTV-Setup-3.0.25.exe",
+  "sha256": "a3e17da2e94f04334847ef65cad67c0c5eddf7c1aef37c8df073d3bc7f6398fe",
+  "size": 19356152,
+  "notes": "Helios SSTV 3.0.25: Chrome/Neon Outline and 3D text, improved 4:3 RX layout and History synchronization, Repeater activation choices, TCI/PTT fixes, reception JSON and paired image copies, faster picture ordering and WAV/metadata corrections. Existing settings retained. Standard installer only; no separate LegacyBeta package. Close Helios before updating."
 }
