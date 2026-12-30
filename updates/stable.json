@@ -1,8 +1,8 @@
 {
-  "version": "3.0.25",
+  "version": "3.0.26",
   "channel": "stable",
-  "url": "https://github.com/sv5byp/HeliosSSTV/releases/download/v3.0.25/HeliosSSTV-Setup-3.0.25.exe",
-  "sha256": "a3e17da2e94f04334847ef65cad67c0c5eddf7c1aef37c8df073d3bc7f6398fe",
-  "size": 19356152,
-  "notes": "Helios SSTV 3.0.25: Chrome/Neon Outline and 3D text, improved 4:3 RX layout and History synchronization, Repeater activation choices, TCI/PTT fixes, reception JSON and paired image copies, faster picture ordering and WAV/metadata corrections. Existing settings retained. Standard installer only; no separate LegacyBeta package. Close Helios before updating."
+  "url": "https://github.com/sv5byp/HeliosSSTV/releases/download/v3.0.26/HeliosSSTV-Setup-3.0.26.exe",
+  "sha256": "115c0219230ae51526d92f73c01b75e2a7edb2441fc72b1514cc7ef13c0d522a",
+  "size": 19365424,
+  "notes": "Helios SSTV 3.0.26: new Helios Hybrid 21s colour mode (21.16 seconds, 192x144, excluding CW); clearer Hybrid 106s, 53s, 21s and B/W 11s names. Existing modes, saved selections and earlier3.0.25 features retained. Both peers need Hybrid21s support. English Help updated. Standard installer only; no separate LegacyBeta package. Close Helios before updating."
 }
