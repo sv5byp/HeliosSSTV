@@ -1,8 +1,8 @@
 {
-  "version": "3.0.26",
+  "version": "3.0.28",
   "channel": "beta",
-  "url": "https://github.com/sv5byp/HeliosSSTV/releases/download/v3.0.26/HeliosSSTV-Setup-3.0.26.exe",
-  "sha256": "115c0219230ae51526d92f73c01b75e2a7edb2441fc72b1514cc7ef13c0d522a",
-  "size": 19365424,
-  "notes": "Helios SSTV 3.0.26: new Helios Hybrid 21s colour mode (21.16 seconds, 192x144, excluding CW); clearer Hybrid 106s, 53s, 21s and B/W 11s names. Existing modes, saved selections and earlier3.0.25 features retained. Both peers need Hybrid21s support. English Help updated. Standard installer only; no separate LegacyBeta package. Close Helios before updating."
+  "url": "https://github.com/sv5byp/HeliosSSTV/releases/download/v3.0.28/HeliosSSTV-Setup-3.0.28.exe",
+  "sha256": "787c8fa204be02f8053373af3467f6bb1b0f5279639fbb17f7e6bd679d7cbd18",
+  "size": 19414781,
+  "notes": "Helios SSTV 3.0.28: new Receive Lookup tab with optional QRZ XML/HamQTH and local ADIF/DXCC; movable and saved Log/History/Lookup order; Latest Call resets every launch. Includes Icom CI-V/IC-718 mode confirmation, shared CAT/PTT and Robot B/W TX fixes. Detailed English Help updated. Existing settings and ADIF retained. Standard installer only; no separate LegacyBeta package. Close Helios before updating."
 }
