@@ -1,8 +1,8 @@
 {
-  "version": "3.0.28",
+  "version": "3.0.29",
   "channel": "beta",
-  "url": "https://github.com/sv5byp/HeliosSSTV/releases/download/v3.0.28/HeliosSSTV-Setup-3.0.28.exe",
-  "sha256": "787c8fa204be02f8053373af3467f6bb1b0f5279639fbb17f7e6bd679d7cbd18",
-  "size": 19414781,
-  "notes": "Helios SSTV 3.0.28: new Receive Lookup tab with optional QRZ XML/HamQTH and local ADIF/DXCC; movable and saved Log/History/Lookup order; Latest Call resets every launch. Includes Icom CI-V/IC-718 mode confirmation, shared CAT/PTT and Robot B/W TX fixes. Detailed English Help updated. Existing settings and ADIF retained. Standard installer only; no separate LegacyBeta package. Close Helios before updating."
+  "url": "https://github.com/sv5byp/HeliosSSTV/releases/download/v3.0.29/HeliosSSTV-Setup-3.0.29.exe",
+  "sha256": "38ac61b00d73c3aaf34bf086bc55f53b2e171ac6931af9fd5be5a9df67a2b5e3",
+  "size": 19429313,
+  "notes": "Helios SSTV 3.0.29: four-row Hybrid 116s, 58s, 24s and B/W 13s replace the retired eight-row family. Both stations need compatible four-row versions; ordinary3.0.28/eight-row-only versions are incompatible. Repeater Activation is now visible above Access tone; Always active - no access tone works without1750Hz. Old Hybrid selections migrate; a retired-Hybrid automatic Beacon is disabled for review. Other settings and personal data retained. English Help updated. Standard installer only; no separate LegacyBeta package. Close Helios before updating."
 }
