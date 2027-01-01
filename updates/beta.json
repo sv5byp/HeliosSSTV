@@ -1,8 +1,8 @@
 {
-  "version": "3.0.32",
-  "url": "https://github.com/sv5byp/HeliosSSTV/releases/download/v3.0.32/HeliosSSTV-Setup-3.0.32.exe",
-  "sha256": "368907712748efcaa67c97cd1686b40f55ae61aec36c8cc7f964181f3888f383",
-  "size": 20054954,
-  "notes": "Helios SSTV 3.0.32: Picture editor guides appear on opening without a click. Enter retains finished picture text and clears/focuses the input for a new message; Shift+Enter adds a line. Open-hand hover and closed-hand dragging; subtle template separator. New CQ Silver Chrome template added once without replacing personal templates. Existing settings, data, CAT/PTT, audio and Hybrid formats retained. English Help updated. Standard installer only; no separate LegacyBeta package. Close Helios before updating and keep the existing installation folder.",
+  "version": "3.0.33",
+  "url": "https://github.com/sv5byp/HeliosSSTV/releases/download/v3.0.33/HeliosSSTV-Setup-3.0.33.exe",
+  "sha256": "7964618f6761717e064a22fced932c1f1c6ef6eb6a33af415ed9e3782e1d553d",
+  "size": 20061859,
+  "notes": "Helios SSTV 3.0.33: Prevents native Windows/USB transmit audio interruptions while opening History pictures or doing interface work. Live level and Stop retained. TCI audio unchanged. Existing settings, pictures, templates, logs, CAT/PTT, editor and Hybrid formats retained. English Help updated. Standard installer only; no separate LegacyBeta package. Close Helios before updating and keep the existing installation folder.",
   "channel": "beta"
 }
