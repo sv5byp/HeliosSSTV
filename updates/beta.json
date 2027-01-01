@@ -1,8 +1,8 @@
 {
-  "version": "3.0.30",
-  "channel": "beta",
-  "url": "https://github.com/sv5byp/HeliosSSTV/releases/download/v3.0.30/HeliosSSTV-Setup-3.0.30.exe",
-  "sha256": "1d4f6e33b9fa9187690c3b10dc13bc27a6410cd3dd72b9761b2cba39781b1a93",
-  "size": 20038389,
-  "notes": "Helios SSTV 3.0.30: CAT connection idle-line protection from James's tested Private4; Icom Repeater RX-release retry and pending-PTT transmission guard from Jochen Private3. Five losslessly cropped operator pictures added once without replacing personal pictures. Existing settings, data and 3.0.29 Hybrid waveforms retained. English Help updated. Four-row Hybrid compatibility requirements unchanged. Standard installer only; no separate LegacyBeta package. Close Helios before updating and keep the existing installation folder."
+  "version": "3.0.31",
+  "url": "https://github.com/sv5byp/HeliosSSTV/releases/download/v3.0.31/HeliosSSTV-Setup-3.0.31.exe",
+  "sha256": "98a5c99edbf7baf5b63c1de17b92681ef649dc9106890814c785440be09e20da",
+  "size": 20045610,
+  "notes": "Helios SSTV 3.0.31: direct typing in the Picture editor without New Text. Click and type, Enter finishes, Shift+Enter adds a line, double-click edits existing text. Starts empty without automatic %CALL%; current work and existing templates retained. English Help updated. Previous CAT/PTT, Repeater, audio, Hybrid and settings retained. Standard installer only; no separate LegacyBeta package. Close Helios before updating and keep the existing installation folder.",
+  "channel": "beta"
 }
