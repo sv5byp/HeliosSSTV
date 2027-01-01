@@ -1,8 +1,8 @@
 {
-  "version": "3.0.29",
+  "version": "3.0.30",
   "channel": "beta",
-  "url": "https://github.com/sv5byp/HeliosSSTV/releases/download/v3.0.29/HeliosSSTV-Setup-3.0.29.exe",
-  "sha256": "38ac61b00d73c3aaf34bf086bc55f53b2e171ac6931af9fd5be5a9df67a2b5e3",
-  "size": 19429313,
-  "notes": "Helios SSTV 3.0.29: four-row Hybrid 116s, 58s, 24s and B/W 13s replace the retired eight-row family. Both stations need compatible four-row versions; ordinary3.0.28/eight-row-only versions are incompatible. Repeater Activation is now visible above Access tone; Always active - no access tone works without1750Hz. Old Hybrid selections migrate; a retired-Hybrid automatic Beacon is disabled for review. Other settings and personal data retained. English Help updated. Standard installer only; no separate LegacyBeta package. Close Helios before updating."
+  "url": "https://github.com/sv5byp/HeliosSSTV/releases/download/v3.0.30/HeliosSSTV-Setup-3.0.30.exe",
+  "sha256": "1d4f6e33b9fa9187690c3b10dc13bc27a6410cd3dd72b9761b2cba39781b1a93",
+  "size": 20038389,
+  "notes": "Helios SSTV 3.0.30: CAT connection idle-line protection from James's tested Private4; Icom Repeater RX-release retry and pending-PTT transmission guard from Jochen Private3. Five losslessly cropped operator pictures added once without replacing personal pictures. Existing settings, data and 3.0.29 Hybrid waveforms retained. English Help updated. Four-row Hybrid compatibility requirements unchanged. Standard installer only; no separate LegacyBeta package. Close Helios before updating and keep the existing installation folder."
 }
