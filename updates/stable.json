@@ -1,8 +1,8 @@
 {
-  "version": "3.0.33",
-  "url": "https://github.com/sv5byp/HeliosSSTV/releases/download/v3.0.33/HeliosSSTV-Setup-3.0.33.exe",
-  "sha256": "7964618f6761717e064a22fced932c1f1c6ef6eb6a33af415ed9e3782e1d553d",
-  "size": 20061859,
-  "notes": "Helios SSTV 3.0.33: Prevents native Windows/USB transmit audio interruptions while opening History pictures or doing interface work. Live level and Stop retained. TCI audio unchanged. Existing settings, pictures, templates, logs, CAT/PTT, editor and Hybrid formats retained. English Help updated. Standard installer only; no separate LegacyBeta package. Close Helios before updating and keep the existing installation folder.",
+  "version": "3.0.34",
+  "url": "https://github.com/sv5byp/HeliosSSTV/releases/download/v3.0.34/HeliosSSTV-Setup-3.0.34.exe",
+  "sha256": "5a816b58ea3d1d1f834a09b90f729bd3db8f960fcf9ad68413693e3e7d07290e",
+  "size": 20063561,
+  "notes": "Helios SSTV 3.0.34: Fixes %NAME% in the Picture editor Header strip using your name from Settings > Station, in preview and transmitted pictures. Existing header text and settings preserved. Includes all 3.0.33 features and native Windows/USB audio continuity correction. CAT/PTT, TCI, codecs and Hybrid formats unchanged. English Help updated. Standard installer only; no separate LegacyBeta package. Close Helios before updating and keep the existing installation folder.",
   "channel": "stable"
 }
